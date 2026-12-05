@@ -1,0 +1,9 @@
+streamlit>=1.37
+ultralytics>=8.3
+opencv-python-headless
+numpy
+pandas
+scikit-image
+scipy
+scikit-learn==1.5.2
+joblib
