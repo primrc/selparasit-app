@@ -1,9 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 streamlit>=1.37
 ultralytics>=8.3
+torch
+torchvision
 opencv-python-headless
 numpy
 pandas
 scikit-image
 scipy
-scikit-learn==1.5.2
+scikit-learn>=1.6
 joblib
