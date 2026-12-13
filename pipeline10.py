@@ -100,7 +100,7 @@ def muat_konfigurasi(folder):
     return np.array(cfg["reinhard_t_mean"]), np.array(cfg["reinhard_t_std"]), cfg
 
 
-def analisis(gambar_bgr, yolo, svm, t_mean, t_std, conf=0.25, iou=0.7):
+def analisis(gambar_bgr, yolo, svm, t_mean, t_std, conf=0.10, iou=0.7):
     """Mengembalikan (daftar sel, gambar beranotasi RGB, jumlah sel terdeteksi YOLO)."""
     H, W = gambar_bgr.shape[:2]
     res = yolo.predict(source=gambar_bgr, imgsz=640, conf=conf, iou=iou, verbose=False)[0]

@@ -96,7 +96,8 @@ st.markdown(
 
 with st.sidebar:
     st.markdown("### ⚙️ Pengaturan")
-    conf = st.slider("Ambang keyakinan deteksi", 0.05, 0.90, 0.25, 0.05)
+    conf = st.slider("Ambang keyakinan deteksi", 0.05, 0.90, 0.10, 0.05,
+                     help="Default 0,10: recall trofozoit lebih tinggi. Jumlah sel total belum tervalidasi.")
     st.markdown("---")
     st.markdown("**Legenda**")
     for kode in KELAS:
